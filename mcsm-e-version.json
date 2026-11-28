@@ -1,26 +1,46 @@
 {
-  "version": "v4.9.7",
-  "previous_version": "v4.9.6",
+  "version": "v4.9.8",
+  "previous_version": "v4.9.7",
   "source_repository": "HRxuan/MCSManager-Personal-Edition",
-  "release_url": "https://github.com/HRxuan/MCSManager-Personal-Edition/releases/tag/v4.9.7",
-  "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 更新默认站点图标和面板 Logo\n",
-  "release_notes_zh": "## 变更\n\n- 更新默认站点图标和面板 Logo",
+  "release_url": "https://github.com/HRxuan/MCSManager-Personal-Edition/releases/tag/v4.9.8",
+  "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 暂停后台页面的浏览器历史记录更新\n",
+  "release_notes_zh": "## 变更\n\n- 暂停后台页面的浏览器历史记录更新",
   "release_notes_en": "## Change\n\n- Feature and upstream updates",
   "last_updated": "2026-11-28",
-  "released_at": "2026-11-28T09:03:20.727806+00:00",
+  "released_at": "2026-11-28T11:10:55.252968+00:00",
   "commits": [
     {
-      "hash": "50d7c03232fad3ab94558d6a4526583180f5ca71",
-      "short_hash": "50d7c03",
-      "subject": "更新默认站点图标和面板 Logo",
+      "hash": "ae85392d337a373fc2a941dfffadb2fe24e8d294",
+      "short_hash": "ae85392",
+      "subject": "暂停后台页面的浏览器历史记录更新",
       "category": "updates",
       "files": [
-        "frontend/public/favicon.ico",
-        "frontend/src/assets/logo.png"
+        "frontend/src/main.ts"
       ]
     }
   ],
   "history": [
+    {
+      "version": "v4.9.8",
+      "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 暂停后台页面的浏览器历史记录更新\n",
+      "release_notes_zh": "## 变更\n\n- 暂停后台页面的浏览器历史记录更新",
+      "release_notes_en": "## Change\n\n- Feature and upstream updates",
+      "date": "2026-11-28",
+      "released_at": "2026-11-28T11:10:55.252968+00:00",
+      "commits": [
+        {
+          "hash": "ae85392d337a373fc2a941dfffadb2fe24e8d294",
+          "short_hash": "ae85392",
+          "subject": "暂停后台页面的浏览器历史记录更新",
+          "category": "updates",
+          "files": [
+            "frontend/src/main.ts"
+          ]
+        }
+      ],
+      "source_repository": "HRxuan/MCSManager-Personal-Edition",
+      "release_url": "https://github.com/HRxuan/MCSManager-Personal-Edition/releases/tag/v4.9.8"
+    },
     {
       "version": "v4.9.7",
       "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 更新默认站点图标和面板 Logo\n",
