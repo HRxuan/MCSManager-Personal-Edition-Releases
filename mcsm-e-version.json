@@ -1,25 +1,46 @@
 {
-  "version": "v4.9.8",
-  "previous_version": "v4.9.7",
+  "version": "v4.9.9",
+  "previous_version": "v4.9.8",
   "source_repository": "HRxuan/MCSManager-Personal-Edition",
-  "release_url": "https://github.com/HRxuan/MCSManager-Personal-Edition/releases/tag/v4.9.8",
-  "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 暂停后台页面的浏览器历史记录更新\n",
-  "release_notes_zh": "## 变更\n\n- 暂停后台页面的浏览器历史记录更新",
+  "release_url": "https://github.com/HRxuan/MCSManager-Personal-Edition/releases/tag/v4.9.9",
+  "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 更新默认站点图标\n",
+  "release_notes_zh": "## 变更\n\n- 更新默认站点图标",
   "release_notes_en": "## Change\n\n- Feature and upstream updates",
-  "last_updated": "2026-11-28",
-  "released_at": "2026-11-28T11:10:55.252968+00:00",
+  "last_updated": "2026-11-29",
+  "released_at": "2026-11-29T10:30:59.614082+00:00",
   "commits": [
     {
-      "hash": "ae85392d337a373fc2a941dfffadb2fe24e8d294",
-      "short_hash": "ae85392",
-      "subject": "暂停后台页面的浏览器历史记录更新",
+      "hash": "e3fcaa8c9c4dbb047902b0182c50d480aa6ab2ab",
+      "short_hash": "e3fcaa8",
+      "subject": "更新默认站点图标",
       "category": "updates",
       "files": [
-        "frontend/src/main.ts"
+        "frontend/public/favicon.ico"
       ]
     }
   ],
   "history": [
+    {
+      "version": "v4.9.9",
+      "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 更新默认站点图标\n",
+      "release_notes_zh": "## 变更\n\n- 更新默认站点图标",
+      "release_notes_en": "## Change\n\n- Feature and upstream updates",
+      "date": "2026-11-29",
+      "released_at": "2026-11-29T10:30:59.614082+00:00",
+      "commits": [
+        {
+          "hash": "e3fcaa8c9c4dbb047902b0182c50d480aa6ab2ab",
+          "short_hash": "e3fcaa8",
+          "subject": "更新默认站点图标",
+          "category": "updates",
+          "files": [
+            "frontend/public/favicon.ico"
+          ]
+        }
+      ],
+      "source_repository": "HRxuan/MCSManager-Personal-Edition",
+      "release_url": "https://github.com/HRxuan/MCSManager-Personal-Edition/releases/tag/v4.9.9"
+    },
     {
       "version": "v4.9.8",
       "release_notes": "## Change\n\n- Feature and upstream updates\n\n## 变更\n\n- 暂停后台页面的浏览器历史记录更新\n",
